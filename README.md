@@ -1,4 +1,7 @@
 # Ariadna Modular System Power Injector board
+
+**Documentation and blog: [moducard.org](https://moducard.org)**
+
 ![IMG_0537](https://github.com/user-attachments/assets/d3be10e5-bf0e-443a-9e95-a679060ae204)
 
 ## Project Status: **completed**  
